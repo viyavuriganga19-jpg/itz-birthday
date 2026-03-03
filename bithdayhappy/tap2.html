@@ -1,0 +1,21 @@
+<style>
+body{margin:0;height:100vh;background:#050510;color:#fff;font-family:Poppins}
+.tap{
+ position:absolute;
+ left:0;top:0;
+ width:30%;height:100%;
+}
+.hint{
+ position:absolute;
+ left:40px;top:50%;
+ transform:translateY(-50%);
+ font-size:1.3rem;opacity:.7;
+}
+</style>
+
+<div class="hint">Tap here ⬅️</div>
+<div class="tap" onclick="next()"></div>
+
+<script>
+function next(){ location.href="tap3.html"; }
+</script>

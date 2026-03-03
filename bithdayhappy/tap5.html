@@ -1,0 +1,33 @@
+<style>
+body{
+ margin:0;height:100vh;
+ background:#050510;
+ color:#fff;
+ font-family:Poppins;
+ display:flex;
+ justify-content:center;
+ align-items:center;
+}
+.tap{
+ width:120px;height:120px;
+ border-radius:50%;
+ background:linear-gradient(135deg,#ff4fd8,#7b5cff);
+ display:flex;
+ justify-content:center;
+ align-items:center;
+ font-size:1.1rem;
+ cursor:pointer;
+ animation:pulse 1.6s infinite;
+}
+@keyframes pulse{
+ 0%{transform:scale(1)}
+ 50%{transform:scale(1.1)}
+ 100%{transform:scale(1)}
+}
+</style>
+
+<div class="tap" onclick="next()">Tap</div>
+
+<script>
+function next(){ location.href="gift1.html"; }
+</script>

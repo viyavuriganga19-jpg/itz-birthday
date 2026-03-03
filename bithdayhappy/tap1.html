@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Almost There</title>
+<style>
+body{
+  margin:0;
+  height:100vh;
+  background:#050510;
+  color:#fff;
+  font-family:Poppins;
+  display:flex;
+  justify-content:center;
+  align-items:flex-end;
+}
+.hint{
+  margin-bottom:40px;
+  font-size:1.3rem;
+  opacity:.7;
+}
+.tap{
+  position:absolute;
+  bottom:0;
+  width:100%;
+  height:30%;
+}
+</style>
+</head>
+<body>
+
+<div class="hint">Tap here ⬇️</div>
+<div class="tap" onclick="next()"></div>
+
+<script>
+function next(){ location.href="tap2.html"; }
+</script>
+
+</body>
+</html>

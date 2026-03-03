@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Happy Birthday Munish 🎂</title>
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+
+body{
+  height:100vh;
+  background:radial-gradient(circle at top,#120018,#000 70%);
+  font-family:'Poppins','Segoe UI',sans-serif;
+  overflow:hidden;
+  color:#fff;
+  cursor:pointer;
+}
+
+.effects{position:fixed;inset:0;pointer-events:none}
+
+.sparkle{
+  position:absolute;
+  width:5px;height:5px;
+  background:rgba(255,255,255,.85);
+  border-radius:50%;
+  animation:fall 3s linear infinite;
+  box-shadow:0 0 8px white;
+}
+@keyframes fall{to{transform:translateY(110vh);opacity:0}}
+
+.boomer{
+  position:absolute;
+  width:10px;height:18px;
+  border-radius:3px;
+  animation:boom 4s linear infinite;
+}
+@keyframes boom{to{transform:translateY(110vh) rotate(360deg)}}
+
+.emoji{
+  position:absolute;
+  font-size:22px;
+  animation:float 6s linear infinite;
+  opacity:.85;
+}
+@keyframes float{to{transform:translateY(-120vh)}}
+
+.stage{
+  height:100vh;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+}
+
+.card{
+  position:absolute;
+  max-width:680px;
+  width:92%;
+  padding:50px 45px;
+  background:#1b0b2e;
+  border-radius:28px;
+  box-shadow:0 40px 90px rgba(0,0,0,.85);
+  opacity:0;
+  transform:scale(.9);
+  animation:show 1s forwards;
+}
+@keyframes show{to{opacity:1;transform:scale(1)}}
+.hidden{display:none}
+
+.title{font-size:2.6rem;font-weight:800;color:#ffd6ff}
+.name{margin-top:10px;font-size:1.4rem;font-weight:600;color:#ffb6ff}
+p{margin-top:26px;font-size:1.15rem;line-height:1.8;color:#f3e8ff}
+.footer{margin-top:32px;font-size:1rem;color:#ffd6ff}
+
+a.btn{
+  display:inline-block;
+  margin-top:20px;
+  padding:14px 22px;
+  border-radius:18px;
+  background:linear-gradient(135deg,#ff4fd8,#7b5cff);
+  color:#fff;
+  text-decoration:none;
+  font-weight:600;
+}
+
+.tap{
+  position:fixed;
+  bottom:22px;
+  width:100%;
+  text-align:center;
+  font-size:.95rem;
+  opacity:.7;
+}
+</style>
+</head>
+<body>
+
+<audio id="music" loop>
+  <source src="birthday.mp3" type="audio/mpeg">
+</audio>
+
+<div class="effects" id="effects"></div>
+
+<div class="stage">
+
+<!-- Cards c1 to c6 -->
+<div class="card hidden" id="c1">
+  <div class="title">Birthday Celebration</div>
+  <div class="name">For Munish 🎉</div>
+  <p>
+    Today is not just another day — it is a celebration of your presence,
+    your journey, and the positive energy you bring into every space.
+  </p>
+  <div class="footer">Warm Birthday Greetings</div>
+</div>
+
+<div class="card hidden" id="c2">
+  <div class="title">A Note of Appreciation</div>
+  <div class="name">Dear Munish</div>
+  <p>
+    Your dedication, discipline, and calm confidence set you apart.
+    You inspire others simply by being true to who you are.
+  </p>
+  <div class="footer">With Respect</div>
+</div>
+
+<div class="card hidden" id="c3">
+  <div class="title">Strength & Talent</div>
+  <div class="name">Munish</div>
+  <p>
+    When talent meets effort, excellence follows.
+    May this year reward you with growth and meaningful success.
+  </p>
+  <div class="footer">Keep Moving Forward</div>
+</div>
+
+<div class="card hidden" id="c4">
+  <div class="title">Future in Motion</div>
+  <div class="name">Munish Kumar</div>
+  <p>
+    The road ahead is filled with opportunity.
+    Walk it boldly — you are more prepared than you realize.
+  </p>
+  <div class="footer">The Best Is Yet to Come</div>
+</div>
+
+<div class="card hidden" id="c5">
+  <div class="title">It's Your Birthday</div>
+  <div class="name">Happy Birthday Munish 🎂</div>
+  <p>
+    May your life be filled with peace, good health,
+    success, and countless reasons to smile.
+  </p>
+  <div class="footer">Celebrating You Today & Always</div>
+</div>
+
+<div class="card hidden" id="c6">
+  <div class="title">With Best Wishes</div>
+  <div class="name">Dear Munish</div>
+  <p>
+    Thank you for taking a few moments to go through this small birthday journey.
+    It was created with sincere wishes, positivity, and respect for the path ahead.
+  </p>
+  <p>
+    If you enjoyed this experience, I humbly request you to kindly share it
+    once you have completed it. Your smile and happiness truly mean a lot.
+  </p>
+  <a class="btn" href="https://wa.me/?text=I%20have%20completed%20the%20birthday%20journey%20🎂" target="_blank">
+    📤 Share on WhatsApp
+  </a>
+</div>
+
+</div>
+
+<div class="tap">👆 Tap anywhere to start the celebration</div>
+
+<script>
+const effects=document.getElementById("effects");
+
+/* Sparkles */
+for(let i=0;i<180;i++){
+  const s=document.createElement("div");
+  s.className="sparkle";
+  s.style.left=Math.random()*100+"vw";
+  s.style.animationDuration=2+Math.random()*3+"s";
+  effects.appendChild(s);
+}
+
+/* Boomers */
+for(let i=0;i<120;i++){
+  const b=document.createElement("div");
+  b.className="boomer";
+  b.style.left=Math.random()*100+"vw";
+  b.style.background=`hsl(${Math.random()*360},100%,65%)`;
+  b.style.animationDuration=3+Math.random()*3+"s";
+  effects.appendChild(b);
+}
+
+/* Emojis */
+const emojis=["🎉","🎂","🎈","✨","💫","🥳"];
+for(let i=0;i<60;i++){
+  const e=document.createElement("div");
+  e.className="emoji";
+  e.textContent=emojis[Math.floor(Math.random()*emojis.length)];
+  e.style.left=Math.random()*100+"vw";
+  e.style.bottom="-40px";
+  e.style.animationDuration=5+Math.random()*4+"s";
+  effects.appendChild(e);
+}
+
+const music=document.getElementById("music");
+const cards=["c1","c2","c3","c4","c5","c6"];
+let i=0, started=false;
+
+function next(){
+  if(i>0) document.getElementById(cards[i-1]).classList.add("hidden");
+  document.getElementById(cards[i]).classList.remove("hidden");
+  i++;
+  if(i<cards.length){
+    setTimeout(next,4000);
+  } else {
+    // Stop music after last card
+    music.pause();
+    music.currentTime = 0;
+  }
+}
+
+/* Start music and animation on first tap */
+document.body.addEventListener("click",()=>{
+  if(started) return;
+  started=true;
+  music.play();
+  document.querySelector(".tap").style.display="none";
+  next();
+},{once:true});
+</script>
+
+</body>
+</html>

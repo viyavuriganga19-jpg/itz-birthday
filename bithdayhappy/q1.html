@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Life Path 1</title>
+<style>
+body{background:#050510;color:#fff;font-family:Poppins;display:flex;justify-content:center;align-items:center;height:100vh}
+.card{background:#0f0f1a;padding:50px;border-radius:28px;width:90%;max-width:600px;text-align:center}
+button{margin:12px 0;padding:15px;width:100%;border:none;border-radius:16px;
+background:linear-gradient(135deg,#ff4fd8,#7b5cff);color:#fff;font-size:1.1rem}
+</style>
+</head>
+<body>
+
+<div class="card">
+<h1>Munish, when life gives challenges…</h1>
+<button onclick="go('Face them bravely')">Face them bravely</button>
+<button onclick="go('Learn and grow')">Learn and grow</button>
+<button onclick="go('Turn them into strength')">Turn them into strength</button>
+</div>
+
+<audio id="music" autoplay loop muted>
+<source src="birthday.mp3"></audio>
+
+<script>
+document.body.addEventListener("click",()=>{music.muted=false;music.play()},{once:true});
+function go(v){
+ localStorage.setItem("q1",v);
+ location.href="q2.html";
+}
+</script>
+</body>
+</html>
